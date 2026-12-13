@@ -3,3 +3,4 @@ indoor_speed=0.5
 battery_alert=20
 indoor_speed=0.5
 battery_low=15
+sara_note=tested lidar
