@@ -1,2 +1,3 @@
 max_speed=2.0
 battery_alert=20
+indoor_speed=0.5
