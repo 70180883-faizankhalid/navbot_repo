@@ -1,2 +1,3 @@
 max_speed=2.0
 battery_alert=20
+# tuned for indoor tests
